@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Александр Батраков — студент колледжа, изучающий веб-разработку.">
+  <title>Alexander Batrakov — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <header class="header">
+    <a class="logo" href="#home">AB<span>.</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">Обо мне</a><a href="#skills">Навыки</a><a href="#education">Образование</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> ОТКРЫТ К НОВЫМ ВОЗМОЖНОСТЯМ</p>
+        <h1>Александр<br><span>Батраков</span></h1>
+        <p class="hero-subtitle">Студент колледжа <span class="slash">/</span> <span id="typed">Web Developer</span><span class="caret">|</span></p>
+        <p class="hero-description">Изучаю веб-разработку, создаю свои первые проекты и превращаю идеи в работающие сайты.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Мои проекты <span>↗</span></a>
+          <a class="text-link" href="#contact">Связаться со мной <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-label label-top">INTERACTIVE OBJECT <span>001</span></div>
+        <div class="scene" id="scene">
+          <div class="orb">
+            <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div>
+            <div class="orb-core"><span>AB</span></div>
+            <i class="orb-point point-one"></i><i class="orb-point point-two"></i>
+          </div>
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        </div>
+        <div class="visual-label label-bottom">MOVE YOUR CURSOR <span>↗</span></div>
+        <div class="visual-index">01 <span>/</span> 05</div>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ОБО МНЕ</p><h2>Начинаю с интереса.<br><span>Расту через практику.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead reveal">Привет! Я Александр — студент первого курса колледжа, который осваивает мир веб-разработки.</p>
+        <div class="about-text reveal"><p>Мне нравится разбираться, как устроены сайты, экспериментировать с дизайном и писать код. Сейчас я укрепляю базу HTML, CSS и JavaScript и применяю знания на практике.</p><p>Моя цель — постоянно развиваться, собирать портфолио и создавать удобные, аккуратные цифровые продукты.</p><span class="signature">Alexander Batrakov</span></div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / МОЙ СТЕК</p><h2>Инструменты, с которыми<br><span>я работаю и учусь.</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>HTML5</h3><p>Структура и семантика веб-страниц</p><span class="skill-tag">IN PROGRESS</span></article>
+        <article class="skill-card reveal"><span class="skill-number">02</span><div class="skill-icon">✳</div><h3>CSS3</h3><p>Стили, адаптивность и анимации</p><span class="skill-tag">IN PROGRESS</span></article>
+        <article class="skill-card reveal"><span class="skill-number">03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Интерактивность и логика интерфейсов</p><span class="skill-tag">LEARNING</span></article>
+        <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-icon">⌥</div><h3>Git & GitHub</h3><p>Контроль версий и публикация проектов</p><span class="skill-tag">LEARNING</span></article>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">03 / ОБРАЗОВАНИЕ</p><h2>Мой путь<br><span>только начинается.</span></h2></div>
+      <div class="timeline reveal"><div class="timeline-line"></div><div class="timeline-item"><span class="timeline-date">НАСТОЯЩЕЕ ВРЕМЯ</span><div><h3>Колледж</h3><p>Первый курс · Изучение веб-разработки</p><span class="timeline-note">Осваиваю основы программирования и веб-технологий.</span></div><span class="timeline-marker"></span></div></div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">04 / ИЗБРАННОЕ</p><h2>Проекты и<br><span>эксперименты.</span></h2></div>
+      <div class="project-list">
+        <a class="project-card reveal" href="https://github.com/aleksandrbatrakov228-pixel" target="_blank" rel="noreferrer"><div class="project-preview preview-one"><span>AB<span class="preview-dot">.</span></span><i>↗</i></div><div class="project-info"><div><span class="project-type">PERSONAL WEBSITE</span><h3>Личное портфолио</h3><p>Моя визитка и пространство для будущих работ.</p></div><span class="project-arrow">↗</span></div></a>
+        <div class="project-card reveal"><div class="project-preview preview-two"><span class="coming">COMING<br>SOON<span>.</span></span><i>✳</i></div><div class="project-info"><div><span class="project-type">NEXT PROJECT</span><h3>Следующий проект</h3><p>Новые идеи появятся здесь по мере обучения.</p></div><span class="project-arrow">＋</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow reveal">05 / КОНТАКТЫ</p><h2 class="reveal">Есть идея?<br><span>Давай обсудим.</span></h2>
+      <p class="contact-copy reveal">Буду рад новым знакомствам, интересным проектам и полезному обмену опытом.</p>
+      <div class="contact-links reveal"><a href="https://github.com/aleksandrbatrakov228-pixel" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://t.me/santa089" target="_blank" rel="noreferrer">Telegram <span>↗</span></a></div>
+      <footer><a class="logo" href="#home">AB<span>.</span></a><span>© 2026 ALEXANDER BATRAKOV</span><a href="#home">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
